@@ -1,6 +1,6 @@
 ---
 layout: guide
-title: Pump care
+title: Pump Care Guide
 description: Guide.
 permalink: /guides/pump-care/
 ---
